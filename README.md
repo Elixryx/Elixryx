@@ -68,16 +68,15 @@
 </p>
 
 ---
-
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Elixryx&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Elixryx GitHub Stats" height="160" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Elixryx&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Elixryx GitHub Stats" height="160" />
   <img src="https://streak-stats.demolab.com/?user=Elixryx&theme=tokyonight&hide_border=true" alt="Elixryx Streak" height="160" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Elixryx&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Elixryx&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 ### 📬 Connect
